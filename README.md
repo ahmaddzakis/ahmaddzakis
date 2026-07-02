@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Priben Kabare? Wilujeng Rawuh ing Profil Isun!</h1>
+  <h1>Priben Kabare? Wilujeng Rawuh ing Profil Kula!</h1>
   <p><i>Bongkar pasang kode, nggawe game, lan ngulik UI/UX</i></p>
 </div>
 
@@ -37,4 +37,4 @@ When I'm not in front of my screen, you can probably find me managing my hamster
 ### 🤝 Let's Connect!
 If you want to talk about UI/UX case studies, game design concepts, or mobile dev, feel free to reach out!
 *   📫 **Email:** ahmaddzaki141@gmail.com
-*   💼 **LinkedIn:** linkedin.com/in/ahmaddzakis/
+*   💼 **LinkedIn:** https://www.linkedin.com/in/ahmaddzakis/
