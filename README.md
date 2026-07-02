@@ -20,7 +20,7 @@ dzaki@cheribonese:~$ ./sedulur_tech.sh --scan
   I'm currently a 6th-semester Informatics undergraduate student at Pasundan University. I love bridging the gap between aesthetics and functionality, specializing in user-centered design, interactive mobile applications, and engaging gameplay experiences.
 </p>
 
----
+```
 
 ### 🚀 What I'm Currently Working On
 - 📱 **Mobile Development:** Building a mobile learning application and deeply exploring the Flutter SDK environment.
