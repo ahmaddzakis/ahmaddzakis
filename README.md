@@ -37,4 +37,4 @@ When I'm not in front of my screen, you can probably find me managing my hamster
 ### 🤝 Let's Connect!
 If you want to talk about UI/UX case studies, game design concepts, or mobile dev, feel free to reach out!
 *   📫 **Email:** ahmaddzaki141@gmail.com
-*   💼 **LinkedIn:** https://www.linkedin.com/in/ahmaddzakis/
+*   💼 **LinkedIn:** linkedin.com/in/ahmaddzakis/
