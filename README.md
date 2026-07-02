@@ -1,8 +1,20 @@
-<h1 align="center">WILUJENG RAWUH! | ꦕꦆꦫꦌꦧꦎꦤ꧀</h1>
+<div align="center">
+  <h1>Priben Kabare? Wilujeng Rawuh ing Profil Isun!</h1>
+  <p><i>Bongkar pasang kode, nggawe game, lan ngulik UI/UX</i></p>
+</div>
 
-<h2 align="center">Hi there, I'm Ahmad Dzaki! 👋</h2>
+---
 
-<h3 align="center">A passionate Mobile Developer, Game Designer, and UI/UX Enthusiast from Bandung, Indonesia.</h3>
+### 💻 Terminal Diagnostics
+
+```bash
+dzaki@cheribonese:~$ ./sedulur_tech.sh --scan
+[ OK ] Nasi Jamblang & Empal Gentong fuel loaded... 100%
+[ OK ] Initializing Laravel routing...
+[ OK ] Compiling Java Swing & Flutter widgets...
+[ INFO ] Japanese Language Module (N5): Active 🇯🇵
+[ INFO ] UEQ Analysis: User Experience parameters look solid!
+[ SUCCESS ] Environment ready! Baka beli sekien, kapan maning? 🚀
 
 <p align="center">
   I'm currently a 6th-semester Informatics undergraduate student at Pasundan University. I love bridging the gap between aesthetics and functionality, specializing in user-centered design, interactive mobile applications, and engaging gameplay experiences.
