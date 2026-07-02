@@ -15,12 +15,11 @@ dzaki@cheribonese:~$ ./sedulur_tech.sh --scan
 [ INFO ] Japanese Language Module (N5): Active 🇯🇵
 [ INFO ] UEQ Analysis: User Experience parameters look solid!
 [ SUCCESS ] Environment ready! Baka beli sekien, kapan maning? 🚀
+```
 
 <p align="center">
   I'm currently a 6th-semester Informatics undergraduate student at Pasundan University. I love bridging the gap between aesthetics and functionality, specializing in user-centered design, interactive mobile applications, and engaging gameplay experiences.
 </p>
-
-```
 
 ### 🚀 What I'm Currently Working On
 - 📱 **Mobile Development:** Building a mobile learning application and deeply exploring the Flutter SDK environment.
